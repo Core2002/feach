@@ -6,7 +6,7 @@ use walkdir::WalkDir;
 #[derive(Parser, Debug)]
 #[command(
     author,
-    version = "0.1.2",
+    version = "0.1.3",
     about = "This tool can foreach dirs and run command.",
     long_about
 )]
